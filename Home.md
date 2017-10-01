@@ -13,31 +13,52 @@ There is a few commands you will have to edit or change/add to your elite danger
 Change the commands to match the corrisponding binds for elite(IMPORTANT:THEY MUST BE KEYBOARD UNLESS YOU USE A JOYSTICK EMULATOR SUCH AS VJOY).
 #### Under Interface Mode
 ((EDPT:up))    ->UI Panel UP
+
 ((EDPT:down))  ->UI Panel Down
+
 ((EDPT:left))  ->UI Panel Left
+
 ((EDPT:right)) ->UI Panel Right
+
 ((EDPT:nextTab))->Next Panel Tab
+
 ((EDPT:prevTab))->Previous Panel Tab
+
 ((EDPT:accept)) ->UI Panel Select
+
 ((EDPT:back))   ->UI Back
+
 #### Under Mode Switches
 ((EDPT:targets))->Target Panel
+
 ((EDPT:comms))  ->Comms Panel
+
 ((EDPT:roles))  ->Role Panel
+
 ((EDPT:systems))->Systems Panel
 ### (Option 2) edit keybind
 Change the commands to match the corrisponding binds for elite(IMPORTANT:THEY MUST BE KEYBOARD UNLESS YOU USE A JOYSTICK EMULATOR SUCH AS VJOY).
 #### Under Interface Mode
 UI Panel UP       ->w
+
 UI Panel Down     ->s
+
 UI Panel Left     ->a
+
 UI Panel Right    ->d
+
 Next Panel Tab    ->e
+
 Previous Panel Tab->q
+
 UI Panel Select   ->[space bar]
+
 UI Back           ->ctrl
 #### Under Mode Switches
 Target Panel ->1
+
 Comms Panel  ->2
+
 Role Panel   ->3
+
 Systems Panel->4
