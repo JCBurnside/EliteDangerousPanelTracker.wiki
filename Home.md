@@ -2,6 +2,7 @@ Welcome to the EliteDangerousPanelTracker wiki!
 
 # Initial Set-up
 ## 1 Download 
+[here]() for the latest release.
 
 
 ## 2 Install
