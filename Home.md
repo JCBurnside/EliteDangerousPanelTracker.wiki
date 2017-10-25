@@ -2,7 +2,9 @@ Welcome to the EliteDangerousPanelTracker wiki!
 
 # Initial Set-up
 ## 1 Download 
-[here]() for the latest release.
+[here](https://github.com/JCBurnside/EliteDangerousPanelTracker/releases
+***
+) for the latest release.
 
 
 ## 2 Install
@@ -67,3 +69,4 @@ Systems Panel->4
 ---
 And you're done  
 # What to do next
+There are a few example commands you can you use by importing the included profile (BUGGED AT THE MOMENT).  Otherwise you can follow the tutorial for using the plugin [here]()
